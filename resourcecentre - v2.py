@@ -39,6 +39,8 @@ def menu():
             print("Laptops available:", count_available(l))
     return x
 
+def add_item():
+..
 
 def go():
     x = menu()
