@@ -42,6 +42,9 @@ def menu():
 def add_item():
 ..
 
+def cancel_item():
+..
+
 def go():
     x = menu()
     while x != 0:
